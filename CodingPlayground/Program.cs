@@ -33,8 +33,31 @@ public static class Program
         //smallerNumbersThanCurrentSolution.Test();
 
         //FindNumbersSolution
-        FindNumbersSolution findNumbersSolution = new FindNumbersSolution();
-        findNumbersSolution.Test();
+        //FindNumbersSolution findNumbersSolution = new FindNumbersSolution();
+        //findNumbersSolution.Test();
 
+        //Construct2DArraySolution
+        //Construct2DArraySolution construct2DArraySolution = new Construct2DArraySolution();
+        //construct2DArraySolution.Test();
+
+        //FindDisappearedNumberSolution
+        //FindDisappearedNumberSolution findDisappearedNumberSolution = new FindDisappearedNumberSolution();
+        //findDisappearedNumberSolution.Test();
+
+        //GetConcatenationSolution
+        //GetConcatenationSolution getConcatenationSolution = new GetConcatenationSolution();
+        //getConcatenationSolution.Test();
+
+        //FindWordsContainingSolution
+        //FindWordsContainingSolution findWordsContainingSolution = new FindWordsContainingSolution();
+        //findWordsContainingSolution.Test();
+
+        //FinalValueAfterOperationsSolution
+        //FinalValueAfterOperationsSolution finalValueAfterOperationsSolution = new FinalValueAfterOperationsSolution();
+        //finalValueAfterOperationsSolution.Test();
+
+        //RestoreStringSolution
+        RestoreStringSolution restoreStringSolution = new RestoreStringSolution();
+        restoreStringSolution.Test();
     }
 }
